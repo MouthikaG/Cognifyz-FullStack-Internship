@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cognifyz Internship Portal</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(
+                135deg,
+                rgb(249, 237, 240),
+                rgb(230, 200, 183),
+                peru
+            );
+            overflow: hidden;
+            position: relative;
+        }
+
+        .circle1{
+            position: absolute;
+            width: 320px;
+            height: 320px;
+            background-color: rgba(28, 57, 52, 0.18);
+            border-radius: 50%;
+            top: -120px;
+            left: -100px;
+        }
+
+        .circle2{
+            position: absolute;
+            width: 280px;
+            height: 280px;
+            background-color: rgba(186, 106, 54, 0.25);
+            border-radius: 50%;
+            bottom: -90px;
+            right: -80px;
+        }
+
+        .container{
+            width: 450px;
+            padding: 38px;
+            border-radius: 24px;
+            background-color: rgba(255,255,255,0.28);
+            backdrop-filter: blur(14px);
+            box-shadow: 0px 10px 35px rgba(38, 19, 17, 0.25);
+            position: relative;
+            z-index: 1;
+        }
+
+        .portal-tag{
+            width: fit-content;
+            margin: auto;
+            padding: 8px 18px;
+            border-radius: 30px;
+            background-color: rgba(28, 57, 52, 0.15);
+            color: rgb(28, 57, 52);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 20px;
+        }
+
+        .title{
+            text-align: center;
+            font-size: 38px;
+            font-weight: bold;
+            line-height: 1.2;
+            margin-bottom: 12px;
+            color: rgb(38, 19, 17);
+        }
+
+        .title span{
+            color: sienna;
+        }
+
+        .subtitle{
+            text-align: center;
+            color: rgb(70, 70, 70);
+            font-size: 15px;
+            margin-bottom: 32px;
+            line-height: 1.6;
+        }
+
+        .input-group{
+            margin-bottom: 20px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 8px;
+            color: rgb(38, 19, 17);
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        input,
+        select{
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 12px;
+            background-color: rgba(255,255,255,0.75);
+            font-size: 15px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        input:focus,
+        select:focus{
+            transform: scale(1.02);
+            background-color: white;
+            box-shadow: 0px 0px 10px rgba(186, 106, 54, 0.3);
+        }
+
+        button{
+            width: 100%;
+            padding: 15px;
+            margin-top: 12px;
+            border: none;
+            border-radius: 14px;
+            background: linear-gradient(
+                to right,
+                sienna,
+                peru
+            );
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            transform: translateY(-3px);
+            box-shadow: 0px 8px 18px rgba(186, 106, 54, 0.35);
+        }
+
+        .footer-text{
+            text-align: center;
+            margin-top: 22px;
+            color: rgb(60, 60, 60);
+            font-size: 13px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="circle1"></div>
+
+    <div class="circle2"></div>
+
+    <div class="container">
+
+        <div class="portal-tag">
+            COGNIFYZ TECHNOLOGIES
+        </div>
+
+        <div class="title">
+            Internship <span>Application</span> Portal
+        </div>
+
+        <div class="subtitle">
+            Begin your journey with innovation, creativity,
+            and real-world development experience.
+        </div>
+
+        <form action="/submit" method="POST">
+
+            <div class="input-group">
+
+                <label>Full Name</label>
+
+                <input
+                    type="text"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Email Address</label>
+
+                <input
+                    type="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+            </div>
+
+            <div class="input-group">
+
+                <label>College Name</label>
+
+                <input
+                    type="text"
+                    name="college"
+                    placeholder="Enter your college name"
+                    required
+                >
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Select Internship Domain</label>
+
+                <select name="domain" required>
+
+                    <option value="">Choose Domain</option>
+
+                    <option>Full Stack Development</option>
+
+                    <option>Frontend Development</option>
+
+                    <option>Python Development</option>
+
+                    <option>Data Science</option>
+
+                    <option>Machine Learning</option>
+
+                </select>
+
+            </div>
+
+            <button type="submit">
+                Submit Application
+            </button>
+
+        </form>
+
+        <div class="footer-text">
+            Designed & Developed for Cognifyz Internship Program
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Application Submitted</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            min-height: 100vh;
+            background: linear-gradient(
+                135deg,
+                rgb(249, 237, 240),
+                rgb(230, 200, 183),
+                peru
+            );
+            overflow-x: hidden;
+            position: relative;
+            padding: 60px 20px;
+        }
+
+        /* Background */
+
+        .circle1{
+            position: fixed;
+            width: 320px;
+            height: 320px;
+            background-color: rgba(28,57,52,0.12);
+            border-radius: 50%;
+            top: -100px;
+            left: -100px;
+            animation: float 6s infinite ease-in-out;
+        }
+
+        .circle2{
+            position: fixed;
+            width: 260px;
+            height: 260px;
+            background-color: rgba(186,106,54,0.22);
+            border-radius: 50%;
+            bottom: -80px;
+            right: -80px;
+            animation: float 7s infinite ease-in-out;
+        }
+
+        @keyframes float{
+
+            0%{
+                transform: translateY(0px);
+            }
+
+            50%{
+                transform: translateY(-20px);
+            }
+
+            100%{
+                transform: translateY(0px);
+            }
+
+        }
+
+        /* Main Container */
+
+        .container{
+            max-width: 1100px;
+            margin: auto;
+            padding: 50px;
+            border-radius: 30px;
+            background-color: rgba(255,255,255,0.25);
+            backdrop-filter: blur(14px);
+            box-shadow: 0px 10px 35px rgba(38,19,17,0.18);
+            position: relative;
+            z-index: 1;
+        }
+
+        .success-tag{
+            width: fit-content;
+            margin: auto;
+            padding: 10px 20px;
+            border-radius: 30px;
+            background-color: rgba(28,57,52,0.12);
+            color: rgb(28,57,52);
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 24px;
+        }
+
+        .title{
+            text-align: center;
+            font-size: 52px;
+            color: rgb(38,19,17);
+            margin-bottom: 16px;
+        }
+
+        .title span{
+            color: sienna;
+        }
+
+        .subtitle{
+            text-align: center;
+            color: rgb(70,70,70);
+            line-height: 1.8;
+            margin-bottom: 45px;
+            font-size: 17px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+
+        .details-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+        }
+
+        .detail-card{
+            background-color: rgba(255,255,255,0.4);
+            padding: 24px;
+            border-radius: 22px;
+            transition: 0.3s;
+            border: 1px solid rgba(255,255,255,0.25);
+        }
+
+        .detail-card:hover{
+            transform: translateY(-6px);
+            box-shadow: 0px 8px 20px rgba(0,0,0,0.08);
+        }
+
+        .detail-title{
+            font-size: 13px;
+            color: sienna;
+            font-weight: bold;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .detail-value{
+            font-size: 16px;
+            color: rgb(45,45,45);
+            line-height: 1.7;
+            word-break: break-word;
+        }
+
+        a{
+            text-decoration: none;
+            color: royalblue;
+            font-weight: bold;
+        }
+
+
+        .stats-section{
+            margin-top: 50px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .stat-box{
+            padding: 24px;
+            border-radius: 20px;
+            text-align: center;
+            background-color: rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .stat-box:hover{
+            transform: scale(1.03);
+        }
+
+        .stat-box h2{
+            color: sienna;
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        .stat-box p{
+            color: rgb(70,70,70);
+            font-weight: bold;
+        }
+
+
+        .button-container{
+            margin-top: 45px;
+            display: flex;
+            justify-content: center;
+        }
+
+        button{
+            padding: 16px 36px;
+            border: none;
+            border-radius: 14px;
+            background: linear-gradient(
+                to right,
+                sienna,
+                peru
+            );
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover{
+            transform: translateY(-3px);
+            box-shadow: 0px 8px 18px rgba(186,106,54,0.35);
+        }
+
+
+        .footer{
+            margin-top: 45px;
+            text-align: center;
+            color: rgb(70,70,70);
+            line-height: 1.8;
+        }
+
+
+        @media(max-width: 700px){
+
+            .container{
+                padding: 35px 20px;
+            }
+
+            .title{
+                font-size: 36px;
+            }
+
+            .subtitle{
+                font-size: 15px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="circle1"></div>
+
+    <div class="circle2"></div>
+
+    <div class="container">
+
+        <div class="success-tag">
+            APPLICATION SUCCESSFUL
+        </div>
+
+        <div class="title">
+            Welcome to <span>Cognifyz</span>
+        </div>
+
+        <div class="subtitle">
+
+            Your internship application has been submitted successfully.
+            Our team will review your profile shortly and contact you regarding the next steps.
+
+        </div>
+
+
+        <div class="details-grid">
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Full Name
+                </div>
+
+                <div class="detail-value">
+                    <%= name %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Email Address
+                </div>
+
+                <div class="detail-value">
+                    <%= email %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Phone Number
+                </div>
+
+                <div class="detail-value">
+                    <%= phone %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    College Name
+                </div>
+
+                <div class="detail-value">
+                    <%= college %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Internship Domain
+                </div>
+
+                <div class="detail-value">
+                    <%= domain %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Skills
+                </div>
+
+                <div class="detail-value">
+                    <%= skills %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Experience Level
+                </div>
+
+                <div class="detail-value">
+                    <%= experience %>
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Portfolio
+                </div>
+
+                <div class="detail-value">
+
+                    <a href="<%= portfolio %>" target="_blank">
+
+                        Visit Portfolio
+
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="detail-card">
+
+                <div class="detail-title">
+                    Resume Link
+                </div>
+
+                <div class="detail-value">
+
+                    <a href="<%= resume %>" target="_blank">
+
+                        View Resume
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="stats-section">
+
+            <div class="stat-box">
+
+                <h2>500+</h2>
+
+                <p>Interns Trained</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>20+</h2>
+
+                <p>Technologies Covered</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>1200+</h2>
+
+                <p>Projects Completed</p>
+
+            </div>
+
+            <div class="stat-box">
+
+                <h2>24/7</h2>
+
+                <p>Mentorship Support</p>
+
+            </div>
+
+        </div>
+
+
+        <div class="button-container">
+
+            <button onclick="window.location.href='/'">
+
+                Submit Another Response
+
+            </button>
+
+        </div>
+
+
+        <div class="footer">
+
+            Empowering students with practical skills,
+            real-world projects, and professional development opportunities.
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

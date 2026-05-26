@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta
+name="viewport"
+content="width=device-width, initial-scale=1.0"
+>
+
+<title>Application Submitted</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+linear-gradient(
+135deg,
+rgb(249,237,240),
+rgb(230,200,183),
+peru
+);
+
+}
+
+.container{
+
+width:600px;
+
+padding:40px;
+
+text-align:center;
+
+border-radius:25px;
+
+background:
+rgba(
+255,
+255,
+255,
+0.35
+);
+
+backdrop-filter:
+blur(10px);
+
+}
+
+h1{
+
+color:sienna;
+
+margin-bottom:20px;
+
+}
+
+p{
+
+font-size:18px;
+
+line-height:1.8;
+
+}
+
+button{
+
+margin-top:30px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+color:white;
+
+background:
+linear-gradient(
+to right,
+sienna,
+peru
+);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>
+
+Application Submitted 🎉
+
+</h1>
+
+<p>
+
+Thank you
+<%= name %>
+
+for applying.
+
+Your application has been stored successfully.
+
+</p>
+
+<button
+onclick=
+"window.location.href='/applicant'"
+>
+
+Submit Another Response
+
+</button>
+
+</div>
+
+</body>
+
+</html>
